@@ -1,5 +1,9 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # ai-image-generato
+=======
+# AI-Image-Generato
+>>>>>>> 84039486654c29a9c1d31656071f95f8acee0b88
 =======
 AI Text-to-Image Generator (Stable Version)
 A streamlined web application built with Python and Streamlit that transforms text prompts into high-quality images using the Stability AI Stable Diffusion XL model via the Hugging Face Inference API.
